@@ -1,0 +1,37 @@
+Assignment: AI First React Developer Intern
+Objective
+Convert a provided Figma design into a React-based webpage and make it fully dynamic using data-driven components.
+You can be assured that this is not unpaid work, as we are giving you pages that are already live.
+Live page -> https://avua.com/sectors/energy
+What you need to do
+Figma to React
+You are given a Figma design (https://www.figma.com/design/GAWyT5ZHV2342TXko1UaZH/Avua-Dummy-file?node-id=1-166&t=mUqw31cu99BRoh9U-4) 
+Build the UI using React
+Maintain good design accuracy (spacing, fonts, layout) 
+Make it Dynamic (Important)
+Do NOT hardcode content inside components 
+All content (text, sections, cards, etc.) should come from a data file (JSON / JS object)
+Multi-page Data Use Case
+Keep the same UI structure
+Create at least 2 different data sets (example below) 
+https://avua.com/sectors/energy, https://avua.com/sectors/healthcare, https://avua.com/sectors/robotics
+Switching data should update the entire page 
+Example:
+Page 1 → Energy Hiring
+Page 2 → Healthcare Hiring
+Only data changes → UI remains same 
+Component Structure
+Break UI into reusable components (Hero, Features, Sections, Cards, etc.) 
+Each component should accept props from data
+AI Usage (Expected)
+You are encouraged to use AI tools (ChatGPT, Copilot, etc.)
+Focus on speed + correctness, not writing everything from scratch 
+Tech Requirements
+React (functional components) 
+Basic GitHub usage (push your repo) 
+Clean and readable code 
+What we’ll evaluate
+How well you convert design → code
+How clean your component structure is 
+Whether your code is truly dynamic (not hardcoded)
+How effectively you used AI to speed up development
